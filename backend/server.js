@@ -88,7 +88,7 @@ app.post('/api/chat', async (req, res) => {
       });
     }
 
-    await new Promise(resolve => setTimeout(resolve, 500));
+    // Removed artificial delay for faster API responses
 
     let reply;
 
@@ -182,8 +182,6 @@ app.post('/api/contact', async (req, res) => {
       message,
       timestamp: new Date().toISOString()
     });
-
-    await new Promise(resolve => setTimeout(resolve, 1000));
 
     res.json({
       success: true,

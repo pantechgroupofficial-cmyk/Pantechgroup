@@ -131,9 +131,7 @@ export default function Home() {
             <div className="w-24 h-1 bg-primary mb-8"></div>
             <div className="space-y-6">
               <div className="group bg-white p-6 rounded-xl shadow-sm hover:shadow-xl border border-gray-100 hover:border-primary/20 transition-all duration-300 flex items-start gap-4">
-                <div className="bg-primary/10 p-3 rounded-lg group-hover:bg-primary transition-colors flex-shrink-0">
-                  <MapPin className="h-6 w-6 text-primary group-hover:text-white transition-colors" />
-                </div>
+                <img src="/color-replaced.png" alt="Pantech Marine Group" className="h-12 w-auto object-contain flex-shrink-0" loading="lazy" />
                 <div>
                   <p className="font-semibold text-foreground mb-1">Pantech Marine Services DMCEST</p>
                   <p className="text-muted-foreground text-sm leading-relaxed">
@@ -157,9 +155,7 @@ export default function Home() {
               </div>
 
               <div className="group bg-white p-6 rounded-xl shadow-sm hover:shadow-xl border border-gray-100 hover:border-primary/20 transition-all duration-300 flex items-start gap-4">
-                <div className="bg-primary/10 p-3 rounded-lg group-hover:bg-primary transition-colors flex-shrink-0">
-                  <Users className="h-6 w-6 text-primary group-hover:text-white transition-colors" />
-                </div>
+                <img src="/color-replaced.png" alt="Pantech Marine Group" className="h-12 w-auto object-contain flex-shrink-0" loading="lazy" />
                 <div>
                   <p className="font-semibold text-foreground mb-1">Our Surveyors</p>
                   <p className="text-muted-foreground text-sm leading-relaxed">

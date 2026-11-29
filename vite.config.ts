@@ -23,8 +23,9 @@ export default defineConfig(({ mode }) => ({
     minify: "terser",
     terserOptions: {
       compress: {
-        drop_console: mode === "production",
-        drop_debugger: mode === "production",
+        drop_console: true,
+        drop_debugger: true,
+        pure_funcs: ['console.log'],
       },
       output: {
         comments: false,
@@ -72,14 +73,16 @@ export default defineConfig(({ mode }) => ({
     },
     // CSS code splitting
     cssCodeSplit: true,
-    // Source maps for production debugging (optional)
-    sourcemap: mode === "production" ? false : true,
-    // Asset inlining threshold
-    assetsInlineLimit: 4096, // 4kb
+    // Source maps for production debugging
+    sourcemap: false,
+    // Asset inlining threshold - inline small images as base64
+    assetsInlineLimit: 8192, // 8kb - inline small logos/icons
     // Report compressed sizes
     reportCompressedSize: true,
     // Target modern browsers
     target: "esnext",
+    // Enable CSS minification
+    cssMinimizer: "cssnano",
   },
   // Optimize dependencies
   optimizeDeps: {
